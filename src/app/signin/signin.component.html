@@ -1,0 +1,17 @@
+<h1>Registrar</h1>
+<form [formGroup]="userForm" (ngSubmit)="handleSignup()">
+    <label>
+        Nombre de Usuario
+        <input type="text" formControlName="username">
+    </label>
+    <label>
+        E-mail
+        <input type="email" formControlName="email">
+    </label>
+    <label>
+        Contraseña
+        <input type="password" formControlName="password">
+    </label>
+    <button type="submit">Registrar</button>
+    <span>{{ confirmationLabel }}</span>
+</form>

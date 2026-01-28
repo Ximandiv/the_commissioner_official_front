@@ -1,0 +1,13 @@
+<h1>Iniciar Sesión</h1>
+<form [formGroup]="userForm" (ngSubmit)="handleLogin()">
+    <label>
+        Email
+        <input type="email" formControlName="email">
+    </label>
+    <label>
+        Contraseña
+        <input type="password" formControlName="password">
+    </label>
+    <button type="submit">Iniciar Sesión</button>
+    <span>{{ errorLabelMsg }}</span>
+</form>
